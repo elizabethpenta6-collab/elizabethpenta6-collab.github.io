@@ -1,0 +1,1786 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elizabeth ✨ — Artis Cantik nan Gemas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,600&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --sky-50: #f2faff;
+      --sky-100: #e0f3ff;
+      --sky-200: #bfe6ff;
+      --sky-300: #8fd3ff;
+      --sky-400: #5bbcff;
+      --sky-500: #33a3ff;
+      --sky-600: #1b82e6;
+      --navy-800: #16446b;
+      --navy-900: #0e2e4a;
+      --pink-cute: #ff7eb6;
+      --lavender-cute: #b794f4;
+      --white-glass: rgba(255, 255, 255, 0.78);
+      --border-glass: rgba(255, 255, 255, 0.9);
+      --shadow-soft: 0 18px 45px rgba(51, 163, 255, 0.18);
+      --shadow-card: 0 12px 30px rgba(27, 130, 230, 0.14);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Quicksand', system-ui, -apple-system, sans-serif;
+      color: var(--navy-900);
+      background: linear-gradient(160deg, #eff9ff 0%, #d4eeff 38%, #bfe5ff 72%, #e6f6ff 100%);
+      min-height: 100vh;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* Animated Sky Background Decorations */
+    .sky-bg {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      overflow: hidden;
+    }
+
+    .cloud {
+      position: absolute;
+      background: rgba(255, 255, 255, 0.72);
+      border-radius: 999px;
+      filter: blur(1px);
+      animation: floatCloud linear infinite;
+    }
+
+    .cloud::before,
+    .cloud::after {
+      content: '';
+      position: absolute;
+      background: rgba(255, 255, 255, 0.82);
+      border-radius: 50%;
+    }
+
+    .cloud-1 {
+      width: 190px;
+      height: 58px;
+      top: 9%;
+      left: -220px;
+      animation-duration: 36s;
+    }
+    .cloud-1::before { width: 85px; height: 85px; top: -42px; left: 26px; }
+    .cloud-1::after { width: 65px; height: 65px; top: -28px; right: 26px; }
+
+    .cloud-2 {
+      width: 240px;
+      height: 68px;
+      top: 28%;
+      left: -260px;
+      animation-duration: 46s;
+      animation-delay: -16s;
+      opacity: 0.7;
+    }
+    .cloud-2::before { width: 100px; height: 100px; top: -48px; left: 40px; }
+    .cloud-2::after { width: 78px; height: 78px; top: -32px; right: 35px; }
+
+    .cloud-3 {
+      width: 165px;
+      height: 50px;
+      top: 68%;
+      left: -200px;
+      animation-duration: 40s;
+      animation-delay: -26s;
+      opacity: 0.65;
+    }
+    .cloud-3::before { width: 72px; height: 72px; top: -36px; left: 24px; }
+    .cloud-3::after { width: 56px; height: 56px; top: -24px; right: 24px; }
+
+    @keyframes floatCloud {
+      from { transform: translateX(0); }
+      to { transform: translateX(calc(100vw + 360px)); }
+    }
+
+    .bg-bubble {
+      position: absolute;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 30%, rgba(255,255,255,0.9), rgba(143,211,255,0.22));
+      border: 1px solid rgba(255,255,255,0.6);
+      animation: floatBubble 8s ease-in-out infinite;
+    }
+
+    @keyframes floatBubble {
+      0%, 100% { transform: translateY(0) scale(1); }
+      50% { transform: translateY(-22px) scale(1.06); }
+    }
+
+    /* Navbar */
+    .navbar {
+      position: sticky;
+      top: 14px;
+      z-index: 50;
+      width: min(1120px, calc(100% - 28px));
+      margin: 14px auto 0;
+      padding: 12px 22px;
+      background: rgba(255, 255, 255, 0.8);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1.5px solid var(--border-glass);
+      border-radius: 999px;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--navy-900);
+    }
+
+    .brand-badge {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--sky-400), var(--sky-600));
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-family: 'Fredoka', sans-serif;
+      font-weight: 700;
+      font-size: 1.15rem;
+      box-shadow: 0 6px 14px rgba(51, 163, 255, 0.35);
+    }
+
+    .brand-name {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-style: italic;
+      font-weight: 600;
+      font-size: 1.45rem;
+      letter-spacing: 0.3px;
+      color: var(--navy-800);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--navy-800);
+      font-weight: 700;
+      font-size: 0.92rem;
+      padding: 8px 14px;
+      border-radius: 999px;
+      transition: all 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      background: var(--sky-100);
+      color: var(--sky-600);
+      transform: translateY(-1px);
+    }
+
+    .sound-btn {
+      border: 1.5px solid var(--sky-300);
+      background: var(--sky-50);
+      color: var(--navy-800);
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 7px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .sound-btn:hover {
+      background: var(--sky-200);
+      transform: scale(1.04);
+    }
+
+    /* Main Container */
+    main {
+      position: relative;
+      z-index: 2;
+      width: min(1120px, calc(100% - 28px));
+      margin: 26px auto 60px;
+      display: flex;
+      flex-direction: column;
+      gap: 48px;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: var(--white-glass);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 2px solid var(--border-glass);
+      border-radius: 34px;
+      padding: 46px 38px;
+      box-shadow: var(--shadow-soft);
+      display: grid;
+      grid-template-columns: 1.2fr 0.9fr;
+      gap: 34px;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::after {
+      content: '';
+      position: absolute;
+      width: 280px;
+      height: 280px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(91,188,255,0.22), transparent 70%);
+      right: -60px;
+      top: -60px;
+      pointer-events: none;
+    }
+
+    .pill-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: linear-gradient(135deg, #d7f0ff, #ffffff);
+      border: 1.5px solid var(--sky-300);
+      color: var(--sky-600);
+      padding: 7px 16px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.88rem;
+      margin-bottom: 16px;
+      box-shadow: 0 4px 12px rgba(91, 188, 255, 0.15);
+    }
+
+    .hero h1 {
+      font-family: 'Fredoka', sans-serif;
+      font-size: clamp(2.2rem, 4.4vw, 3.35rem);
+      line-height: 1.15;
+      color: var(--navy-900);
+      margin-bottom: 14px;
+    }
+
+    .hero h1 .elizabeth-accent {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-style: italic;
+      background: linear-gradient(120deg, #1b82e6, #5bbcff, #ff7eb6);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero p {
+      font-size: 1.07rem;
+      line-height: 1.68;
+      color: #29567d;
+      margin-bottom: 24px;
+      max-width: 56ch;
+    }
+
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 26px;
+    }
+
+    .mini-badge {
+      background: #fff;
+      border: 1.5px solid var(--sky-200);
+      color: var(--navy-800);
+      padding: 7px 14px;
+      border-radius: 14px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      box-shadow: 0 4px 10px rgba(91, 188, 255, 0.1);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--sky-400), var(--sky-600));
+      color: #fff;
+      border: none;
+      text-decoration: none;
+      padding: 13px 24px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.98rem;
+      cursor: pointer;
+      box-shadow: 0 10px 24px rgba(27, 130, 230, 0.28);
+      transition: all 0.22s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px) scale(1.02);
+      box-shadow: 0 14px 28px rgba(27, 130, 230, 0.36);
+    }
+
+    .btn-soft {
+      background: #ffffff;
+      color: var(--sky-600);
+      border: 2px solid var(--sky-300);
+      text-decoration: none;
+      padding: 11px 22px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.96rem;
+      cursor: pointer;
+      transition: all 0.22s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn-soft:hover {
+      background: var(--sky-100);
+      transform: translateY(-2px);
+    }
+
+    /* Hero Cute Mascot Card */
+    .hero-visual {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .elizabeth-emblem {
+      width: 260px;
+      height: 260px;
+      border-radius: 50%;
+      background: linear-gradient(145deg, #ffffff, #bfe6ff);
+      border: 5px solid #ffffff;
+      box-shadow: 0 18px 40px rgba(51, 163, 255, 0.28);
+      display: grid;
+      place-items: center;
+      position: relative;
+      animation: gentleBob 4s ease-in-out infinite;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    @keyframes gentleBob {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    .elizabeth-emblem:active {
+      transform: scale(0.95);
+    }
+
+    .elizabeth-emblem img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 45%;
+      border-radius: 50%;
+      display: block;
+    }
+
+    .sparkle-float {
+      position: absolute;
+      font-size: 1.5rem;
+      animation: twinkle 2.4s ease-in-out infinite;
+      z-index: 2;
+      pointer-events: none;
+    }
+    .sp-1 { top: 8px; left: 14px; animation-delay: 0s; }
+    .sp-2 { top: 18px; right: 10px; animation-delay: 0.7s; }
+    .sp-3 { bottom: 18px; left: 10px; animation-delay: 1.3s; }
+    .sp-4 { bottom: 10px; right: 18px; animation-delay: 0.4s; }
+
+    @keyframes twinkle {
+      0%, 100% { transform: scale(1) rotate(0deg); opacity: 0.9; }
+      50% { transform: scale(1.25) rotate(12deg); opacity: 1; }
+    }
+
+    .love-counter-pill {
+      background: #fff;
+      border: 1.5px solid var(--sky-300);
+      padding: 8px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      color: var(--navy-800);
+      box-shadow: 0 6px 16px rgba(51, 163, 255, 0.14);
+      cursor: pointer;
+      transition: transform 0.18s ease;
+    }
+
+    .love-counter-pill:hover {
+      transform: scale(1.05);
+    }
+
+    /* Section Headers */
+    .section-card {
+      background: var(--white-glass);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 2px solid var(--border-glass);
+      border-radius: 32px;
+      padding: 36px 32px;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 28px;
+    }
+
+    .section-header .sub {
+      display: inline-block;
+      color: var(--sky-600);
+      background: var(--sky-100);
+      border: 1px solid var(--sky-200);
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .section-header h2 {
+      font-family: 'Fredoka', sans-serif;
+      font-size: clamp(1.7rem, 3vw, 2.3rem);
+      color: var(--navy-900);
+      margin-bottom: 8px;
+    }
+
+    .section-header p {
+      color: #36648b;
+      max-width: 60ch;
+      margin: 0 auto;
+      font-size: 0.98rem;
+      line-height: 1.55;
+    }
+
+    /* 3 Photo Gallery */
+    .photo-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .polaroid {
+      background: #ffffff;
+      border-radius: 24px;
+      padding: 14px 14px 18px;
+      border: 2px solid var(--sky-200);
+      box-shadow: 0 12px 26px rgba(51, 163, 255, 0.14);
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .polaroid:hover {
+      transform: translateY(-8px) rotate(-0.8deg);
+      box-shadow: 0 20px 36px rgba(51, 163, 255, 0.24);
+    }
+
+    .polaroid:nth-child(2):hover {
+      transform: translateY(-8px) rotate(0.8deg);
+    }
+
+    .photo-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      border-radius: 18px;
+      overflow: hidden;
+      background: linear-gradient(145deg, #dff3ff, #bfe5ff);
+      border: 2px dashed #7cc4ff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    .photo-frame.has-photo {
+      border-style: solid;
+      border-color: var(--sky-200);
+    }
+
+    .photo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.35s ease;
+    }
+
+    .polaroid:hover .photo-frame img {
+      transform: scale(1.04);
+    }
+
+    .photo-placeholder {
+      text-align: center;
+      padding: 20px;
+      color: var(--navy-800);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .photo-placeholder .cam-icon {
+      font-size: 2.5rem;
+      background: #fff;
+      width: 68px;
+      height: 68px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 8px 18px rgba(51, 163, 255, 0.2);
+    }
+
+    .photo-placeholder strong {
+      font-family: 'Fredoka', sans-serif;
+      font-size: 1.05rem;
+    }
+
+    .photo-placeholder small {
+      font-size: 0.82rem;
+      color: #42749e;
+      line-height: 1.4;
+    }
+
+    .photo-tape {
+      position: absolute;
+      top: -10px;
+      left: 50%;
+      transform: translateX(-50%) rotate(-2deg);
+      width: 82px;
+      height: 22px;
+      background: rgba(143, 211, 255, 0.65);
+      border: 1px solid rgba(255, 255, 255, 0.8);
+      border-radius: 4px;
+      z-index: 3;
+      pointer-events: none;
+    }
+
+    .photo-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 0 4px;
+    }
+
+    .photo-caption-input {
+      border: none;
+      background: transparent;
+      font-family: 'Fredoka', sans-serif;
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--navy-800);
+      width: 100%;
+      outline: none;
+      border-bottom: 1.5px dashed transparent;
+      padding: 2px 0;
+    }
+
+    .photo-caption-input:focus {
+      border-bottom-color: var(--sky-400);
+    }
+
+    .photo-btn-group {
+      display: flex;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .mini-icon-btn {
+      border: 1.5px solid var(--sky-200);
+      background: var(--sky-50);
+      color: var(--sky-600);
+      border-radius: 10px;
+      padding: 5px 9px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .mini-icon-btn:hover {
+      background: var(--sky-200);
+      transform: scale(1.06);
+    }
+
+    /* Interactive Bias Faces Section */
+    .party-bar {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 24px;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .bias-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .bias-card {
+      background: linear-gradient(175deg, #ffffff 0%, #e9f6ff 100%);
+      border: 2px solid var(--sky-200);
+      border-radius: 28px;
+      padding: 22px 18px 20px;
+      text-align: center;
+      box-shadow: var(--shadow-card);
+      position: relative;
+      overflow: visible;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      transition: border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .bias-card:hover {
+      border-color: var(--sky-400);
+      box-shadow: 0 18px 38px rgba(51, 163, 255, 0.24);
+    }
+
+    .bias-badge {
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: var(--sky-100);
+      color: var(--sky-600);
+      border: 1px solid var(--sky-200);
+    }
+
+    .bias-card h3 {
+      font-family: 'Fredoka', sans-serif;
+      font-size: 1.32rem;
+      color: var(--navy-900);
+    }
+
+    .speech-bubble {
+      min-height: 44px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #ffffff;
+      border: 1.5px solid var(--sky-300);
+      border-radius: 18px;
+      padding: 8px 14px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--navy-800);
+      box-shadow: 0 6px 14px rgba(91, 188, 255, 0.12);
+      position: relative;
+      width: 100%;
+      transition: transform 0.2s ease;
+    }
+
+    /* Clickable Face Stage */
+    .face-stage {
+      width: 196px;
+      height: 196px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 30%, #ffffff, #cdeaff);
+      border: 4px solid #ffffff;
+      box-shadow: 0 12px 26px rgba(51, 163, 255, 0.22), inset 0 -8px 18px rgba(91, 188, 255, 0.2);
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      user-select: none;
+      position: relative;
+      transition: transform 0.16s cubic-bezier(0.34, 1.56, 0.64, 1);
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .face-stage:hover {
+      transform: scale(1.04);
+    }
+
+    .face-stage svg {
+      width: 172px;
+      height: 172px;
+      overflow: visible;
+      animation: idleFloat 3.4s ease-in-out infinite;
+    }
+
+    @keyframes idleFloat {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-6px) rotate(1.2deg); }
+    }
+
+    /* Eye blinking idle */
+    .eye-group {
+      transform-origin: center;
+      animation: blinkIdle 4.5s infinite;
+    }
+
+    @keyframes blinkIdle {
+      0%, 46%, 50%, 96%, 100% { transform: scaleY(1); }
+      48%, 98% { transform: scaleY(0.08); }
+    }
+
+    /* Interactive Pop Animations on Click */
+    .face-stage.anim-boing {
+      animation: faceBoing 0.55s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    @keyframes faceBoing {
+      0% { transform: scale(1); }
+      25% { transform: scale(1.18, 0.86) rotate(-5deg); }
+      55% { transform: scale(0.92, 1.14) rotate(5deg); }
+      80% { transform: scale(1.05, 0.97) rotate(-2deg); }
+      100% { transform: scale(1) rotate(0deg); }
+    }
+
+    .face-stage.anim-dance {
+      animation: faceDance 0.65s ease-in-out;
+    }
+    @keyframes faceDance {
+      0%, 100% { transform: translateY(0) rotate(0deg); }
+      20% { transform: translateY(-16px) rotate(-8deg) scale(1.08); }
+      45% { transform: translateY(2px) rotate(8deg) scale(0.96); }
+      70% { transform: translateY(-12px) rotate(-5deg) scale(1.06); }
+    }
+
+    .face-stage.anim-spin {
+      animation: faceWiggle 0.6s ease-in-out;
+    }
+    @keyframes faceWiggle {
+      0% { transform: scale(1) rotate(0deg); }
+      25% { transform: scale(1.14) rotate(-12deg); }
+      50% { transform: scale(1.16) rotate(12deg); }
+      75% { transform: scale(1.08) rotate(-6deg); }
+      100% { transform: scale(1) rotate(0deg); }
+    }
+
+    /* Custom face photo mode inside bias card */
+    .bias-custom-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 50%;
+      display: none;
+    }
+
+    .face-stage.using-photo .bias-custom-img {
+      display: block;
+    }
+
+    .face-stage.using-photo svg {
+      display: none;
+    }
+
+    /* Floating Particle Burst */
+    .particle {
+      position: fixed;
+      pointer-events: none;
+      z-index: 999;
+      font-size: 1.45rem;
+      animation: particleFly 1.05s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      user-select: none;
+    }
+
+    @keyframes particleFly {
+      0% {
+        opacity: 1;
+        transform: translate(0, 0) scale(0.5) rotate(0deg);
+      }
+      70% {
+        opacity: 1;
+      }
+      100% {
+        opacity: 0;
+        transform: translate(var(--tx), var(--ty)) scale(1.3) rotate(var(--rot));
+      }
+    }
+
+    .bias-stats {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      gap: 8px;
+      padding-top: 4px;
+    }
+
+    .tap-pill {
+      background: var(--sky-100);
+      color: var(--navy-800);
+      border: 1px solid var(--sky-200);
+      border-radius: 999px;
+      padding: 5px 12px;
+      font-size: 0.82rem;
+      font-weight: 700;
+    }
+
+    .mood-tag {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--sky-600);
+    }
+
+    .bias-controls {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    /* About / Fun Facts */
+    .facts-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .fact-box {
+      background: #ffffff;
+      border: 1.5px solid var(--sky-200);
+      border-radius: 22px;
+      padding: 20px;
+      box-shadow: 0 8px 20px rgba(51, 163, 255, 0.1);
+      transition: transform 0.2s ease;
+    }
+
+    .fact-box:hover {
+      transform: translateY(-4px);
+    }
+
+    .fact-emoji {
+      font-size: 1.9rem;
+      margin-bottom: 8px;
+      display: inline-block;
+    }
+
+    .fact-box h4 {
+      font-family: 'Fredoka', sans-serif;
+      font-size: 1.1rem;
+      color: var(--navy-900);
+      margin-bottom: 6px;
+    }
+
+    .fact-box p {
+      font-size: 0.92rem;
+      color: #36648b;
+      line-height: 1.5;
+    }
+
+    /* Lightbox Modal */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(14, 46, 74, 0.72);
+      backdrop-filter: blur(8px);
+      z-index: 200;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .lightbox.open {
+      display: flex;
+    }
+
+    .lightbox-box {
+      background: #ffffff;
+      border: 3px solid var(--sky-300);
+      border-radius: 28px;
+      padding: 18px;
+      max-width: 520px;
+      width: 100%;
+      text-align: center;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.3);
+      position: relative;
+    }
+
+    .lightbox-box img {
+      width: 100%;
+      max-height: 70vh;
+      object-fit: contain;
+      border-radius: 18px;
+      background: var(--sky-50);
+    }
+
+    .lightbox-caption {
+      font-family: 'Fredoka', sans-serif;
+      font-size: 1.15rem;
+      margin-top: 12px;
+      color: var(--navy-900);
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: -14px;
+      right: -14px;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      border: 2px solid #fff;
+      background: var(--sky-500);
+      color: #fff;
+      font-weight: 700;
+      font-size: 1.1rem;
+      cursor: pointer;
+      box-shadow: 0 6px 14px rgba(0,0,0,0.2);
+    }
+
+    footer {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      padding: 24px 16px 38px;
+      color: var(--navy-800);
+      font-weight: 700;
+      font-size: 0.94rem;
+    }
+
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 34px 22px;
+      }
+      .hero p { margin-inline: auto; }
+      .hero-badges, .hero-actions { justify-content: center; }
+      .photo-grid, .bias-grid, .facts-grid {
+        grid-template-columns: 1fr;
+      }
+      .section-card {
+        padding: 26px 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Sky Blue Clouds & Bubbles -->
+  <div class="sky-bg" aria-hidden="true">
+    <div class="cloud cloud-1"></div>
+    <div class="cloud cloud-2"></div>
+    <div class="cloud cloud-3"></div>
+    <div class="bg-bubble" style="width:90px;height:90px;top:16%;right:8%;animation-delay:0s;"></div>
+    <div class="bg-bubble" style="width:55px;height:55px;top:52%;left:5%;animation-delay:2s;"></div>
+    <div class="bg-bubble" style="width:110px;height:110px;bottom:10%;right:12%;animation-delay:1s;"></div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <a href="#beranda" class="brand">
+      <div class="brand-badge">E</div>
+      <span class="brand-name">Elizabeth ✨</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#beranda">Beranda</a>
+      <a href="#galeri-foto">3 Foto Saya</a>
+      <a href="#animasi-muka">Animasi Bias</a>
+      <a href="#tentang">Tentang</a>
+    </nav>
+    <button class="sound-btn" id="soundToggle" type="button">🔊 Suara: ON</button>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="beranda" class="hero">
+      <div>
+        <div class="pill-tag">🦋 Artis Cantik nan Gemas • Blue Sky Edition</div>
+        <h1>
+          Hai, Aku <span class="elizabeth-accent">Elizabeth</span>! 💙
+        </h1>
+        <p>
+          Selamat datang di duniaku yang bernuansa <strong>biru muda</strong> yang manis, ceria, dan penuh kilau gemas!
+          Di sini ada <strong>3 foto spesialku</strong> serta <strong>animasi muka interaktif</strong> dari
+          <em>Jungkook BTS</em>, <em>James CORTIS</em>, dan <em>Ryul LNGSHOT</em> yang bisa langsung kamu pencet!
+        </p>
+        <div class="hero-badges">
+          <span class="mini-badge">🌸 Aura Gemas 100%</span>
+          <span class="mini-badge">🩵 Nuansa Biru Muda</span>
+          <span class="mini-badge">📸 3 Foto Spesial</span>
+          <span class="mini-badge">✨ Bias Interaktif</span>
+        </div>
+        <div class="hero-actions">
+          <a href="#animasi-muka" class="btn-primary">Pencet Animasi Muka! 🎉</a>
+          <a href="#galeri-foto" class="btn-soft">Lihat 3 Foto Saya 📸</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="elizabeth-emblem" id="elizabethMascot" title="Pencet Elizabeth!">
+          <span class="sparkle-float sp-1">✨</span>
+          <span class="sparkle-float sp-2">🩵</span>
+          <span class="sparkle-float sp-3">🦋</span>
+          <span class="sparkle-float sp-4">🌸</span>
+          <img src="penta4.jpeg" alt="Foto Elizabeth" />
+        </div>
+        <button type="button" class="love-counter-pill" id="loveBtn">
+          🩵 Kirim Love untuk Elizabeth: <span id="loveCount">99</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- 3 Photos Gallery -->
+    <section id="galeri-foto" class="section-card">
+      <div class="section-header">
+        <span class="sub">📸 Galeri Spesial</span>
+        <h2>3 Foto Cantik Elizabeth</h2>
+        <p>
+          Klik langsung pada bingkai foto untuk memilih <strong>3 foto kamu</strong> dari komputer/HP (otomatis tersimpan di browser),
+          atau letakkan file bernama <code>foto1.jpg</code>, <code>foto2.jpg</code>, <code>foto3.jpg</code> di folder website ini!
+        </p>
+      </div>
+
+      <div class="photo-grid">
+        <!-- Foto 1 -->
+        <article class="polaroid" data-slot="1">
+          <div class="photo-tape"></div>
+          <div class="photo-frame" id="frame-1" onclick="handleFrameClick(1)">
+            <img id="img-1" alt="Foto Elizabeth 1" style="display:none;" />
+            <div class="photo-placeholder" id="ph-1">
+              <div class="cam-icon">📷</div>
+              <strong>Tambah Foto 1</strong>
+              <small>Klik di sini atau drop foto pertama kamu (<code>foto1.jpg</code>)</small>
+            </div>
+          </div>
+          <input type="file" id="file-1" accept="image/*" hidden />
+          <div class="photo-footer">
+            <input class="photo-caption-input" id="cap-1" value="Elizabeth Vibes #1 🩵" aria-label="Caption Foto 1" />
+            <div class="photo-btn-group">
+              <button type="button" class="mini-icon-btn" onclick="triggerUpload(1)" title="Pilih / Ganti Foto">📁</button>
+              <button type="button" class="mini-icon-btn" onclick="openLightbox(1)" title="Perbesar Foto">🔍</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Foto 2 -->
+        <article class="polaroid" data-slot="2">
+          <div class="photo-tape"></div>
+          <div class="photo-frame" id="frame-2" onclick="handleFrameClick(2)">
+            <img id="img-2" alt="Foto Elizabeth 2" style="display:none;" />
+            <div class="photo-placeholder" id="ph-2">
+              <div class="cam-icon">✨</div>
+              <strong>Tambah Foto 2</strong>
+              <small>Klik di sini atau drop foto kedua kamu (<code>foto2.jpg</code>)</small>
+            </div>
+          </div>
+          <input type="file" id="file-2" accept="image/*" hidden />
+          <div class="photo-footer">
+            <input class="photo-caption-input" id="cap-2" value="Gemas Mode ON 🌸" aria-label="Caption Foto 2" />
+            <div class="photo-btn-group">
+              <button type="button" class="mini-icon-btn" onclick="triggerUpload(2)" title="Pilih / Ganti Foto">📁</button>
+              <button type="button" class="mini-icon-btn" onclick="openLightbox(2)" title="Perbesar Foto">🔍</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Foto 3 -->
+        <article class="polaroid" data-slot="3">
+          <div class="photo-tape"></div>
+          <div class="photo-frame" id="frame-3" onclick="handleFrameClick(3)">
+            <img id="img-3" alt="Foto Elizabeth 3" style="display:none;" />
+            <div class="photo-placeholder" id="ph-3">
+              <div class="cam-icon">🦋</div>
+              <strong>Tambah Foto 3</strong>
+              <small>Klik di sini atau drop foto ketiga kamu (<code>foto3.jpg</code>)</small>
+            </div>
+          </div>
+          <input type="file" id="file-3" accept="image/*" hidden />
+          <div class="photo-footer">
+            <input class="photo-caption-input" id="cap-3" value="Blue Sky Princess 💙" aria-label="Caption Foto 3" />
+            <div class="photo-btn-group">
+              <button type="button" class="mini-icon-btn" onclick="triggerUpload(3)" title="Pilih / Ganti Foto">📁</button>
+              <button type="button" class="mini-icon-btn" onclick="openLightbox(3)" title="Perbesar Foto">🔍</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Interactive Bias Faces -->
+    <section id="animasi-muka" class="section-card">
+      <div class="section-header">
+        <span class="sub">🎀 Interactive Bias Zone</span>
+        <h2>Pencet Animasi Muka Favorit!</h2>
+        <p>
+          Pencet muka <strong>Jungkook BTS</strong>, <strong>James CORTIS</strong>, dan <strong>Ryul LNGSHOT</strong> berkali-kali!
+          Setiap kali dipencet, ekspresi wajah mereka berubah, memantul gemas, dan mengeluarkan efek partikel lucu!
+        </p>
+      </div>
+
+      <div class="party-bar">
+        <button type="button" class="btn-primary" id="partyAllBtn">🎉 Pencet Semua Sekaligus!</button>
+        <button type="button" class="btn-soft" id="resetBiasBtn">🔄 Reset Ekspresi</button>
+      </div>
+
+      <div class="bias-grid">
+        <!-- 1. JUNGKOOK BTS -->
+        <article class="bias-card" id="card-jk">
+          <span class="bias-badge">BTS • Golden Maknae 🐰</span>
+          <h3>Jungkook</h3>
+          <div class="speech-bubble" id="quote-jk">Annyeong Elizabeth! Pencet aku dong~ 💜</div>
+
+          <div class="face-stage" id="stage-jk" onclick="pressBias('jk', event)" role="button" tabindex="0" aria-label="Pencet animasi muka Jungkook BTS">
+            <img id="custom-img-jk" class="bias-custom-img" alt="Foto Jungkook" />
+            <svg viewBox="0 0 200 200" id="svg-jk">
+              <!-- Bunny Ears (pop up on excited modes) -->
+              <g id="jk-ears" style="transform-origin:100px 55px; transition: transform 0.3s ease;">
+                <ellipse cx="72" cy="30" rx="13" ry="28" transform="rotate(-12 72 30)" fill="#ffffff" stroke="#8fd3ff" stroke-width="3"/>
+                <ellipse cx="72" cy="32" rx="6.5" ry="18" transform="rotate(-12 72 32)" fill="#ffb3d9"/>
+                <ellipse cx="128" cy="30" rx="13" ry="28" transform="rotate(12 128 30)" fill="#ffffff" stroke="#8fd3ff" stroke-width="3"/>
+                <ellipse cx="128" cy="32" rx="6.5" ry="18" transform="rotate(12 128 32)" fill="#ffb3d9"/>
+              </g>
+              <!-- Neck & Hoodie -->
+              <path d="M58,162 Q100,180 142,162 L150,188 Q100,196 50,188 Z" fill="#9b7bff"/>
+              <rect x="88" y="142" width="24" height="22" rx="10" fill="#ffe2d1"/>
+              <!-- Ears -->
+              <circle cx="52" cy="110" r="10" fill="#ffe2d1"/>
+              <circle cx="148" cy="110" r="10" fill="#ffe2d1"/>
+              <!-- Head -->
+              <ellipse cx="100" cy="106" rx="48" ry="47" fill="#ffe5d5"/>
+              <!-- Wavy Dark Hair -->
+              <path d="M49,102 Q48,48 100,44 Q152,48 151,102 Q144,72 126,84 Q112,62 96,86 Q78,64 62,86 Q54,78 49,102 Z" fill="#1e1b26"/>
+              <!-- Blush -->
+              <ellipse cx="69" cy="119" rx="10" ry="5" fill="#ff94be" opacity="0.65"/>
+              <ellipse cx="131" cy="119" rx="10" ry="5" fill="#ff94be" opacity="0.65"/>
+              <!-- Expression Layer: Normal -->
+              <g id="jk-eyes-normal" class="eye-group">
+                <ellipse cx="79" cy="105" rx="8" ry="9.5" fill="#1b1822"/>
+                <circle cx="76.5" cy="101.5" r="3" fill="#ffffff"/>
+                <circle cx="81.5" cy="108" r="1.5" fill="#ffffff"/>
+                <ellipse cx="121" cy="105" rx="8" ry="9.5" fill="#1b1822"/>
+                <circle cx="118.5" cy="101.5" r="3" fill="#ffffff"/>
+                <circle cx="123.5" cy="108" r="1.5" fill="#ffffff"/>
+              </g>
+              <!-- Expression Layer: Wink -->
+              <g id="jk-eyes-wink" style="display:none;">
+                <path d="M70,106 Q79,97 88,106" fill="none" stroke="#1b1822" stroke-width="3.6" stroke-linecap="round"/>
+                <ellipse cx="121" cy="105" rx="8" ry="9.5" fill="#1b1822"/>
+                <circle cx="118.5" cy="101.5" r="3" fill="#ffffff"/>
+              </g>
+              <!-- Expression Layer: Starry -->
+              <g id="jk-eyes-star" style="display:none;">
+                <text x="79" y="112" text-anchor="middle" font-size="20">🤩</text>
+                <text x="121" y="112" text-anchor="middle" font-size="20">🤩</text>
+              </g>
+              <!-- Expression Layer: Happy Arc -->
+              <g id="jk-eyes-happy" style="display:none;">
+                <path d="M70,106 Q79,94 88,106" fill="none" stroke="#1b1822" stroke-width="3.8" stroke-linecap="round"/>
+                <path d="M112,106 Q121,94 130,106" fill="none" stroke="#1b1822" stroke-width="3.8" stroke-linecap="round"/>
+              </g>
+              <!-- Cute Bunny Mouth & Signature Lip Mole -->
+              <path id="jk-mouth" d="M88,125 Q100,136 112,125" fill="none" stroke="#c95b7a" stroke-width="3.2" stroke-linecap="round"/>
+              <circle cx="107" cy="133" r="1.6" fill="#5c4347"/>
+            </svg>
+          </div>
+
+          <div class="bias-stats">
+            <span class="tap-pill">Dipencet: <strong id="count-jk">0</strong>x</span>
+            <span class="mood-tag" id="mood-jk">Mode: Gemas 🐰</span>
+          </div>
+          <div class="bias-controls">
+            <button type="button" class="mini-icon-btn" onclick="pressBias('jk')">✨ Pencet Animasi</button>
+            <button type="button" class="mini-icon-btn" onclick="triggerBiasPhoto('jk')">🖼️ Pakai Foto</button>
+            <input type="file" id="bias-file-jk" accept="image/*" hidden />
+          </div>
+        </article>
+
+        <!-- 2. JAMES CORTIS -->
+        <article class="bias-card" id="card-james">
+          <span class="bias-badge">CORTIS • Choreographer & Rapper 🎧</span>
+          <h3>James</h3>
+          <div class="speech-bubble" id="quote-james">Yo Elizabeth! Ayo dance bareng biru muda~ 💙</div>
+
+          <div class="face-stage" id="stage-james" onclick="pressBias('james', event)" role="button" tabindex="0" aria-label="Pencet animasi muka James CORTIS">
+            <img id="custom-img-james" class="bias-custom-img" alt="Foto James CORTIS" />
+            <svg viewBox="0 0 200 200" id="svg-james">
+              <!-- Stylish Headphones -->
+              <path d="M46,105 Q46,40 100,40 Q154,40 154,105" fill="none" stroke="#33a3ff" stroke-width="7" stroke-linecap="round"/>
+              <rect x="38" y="92" width="14" height="32" rx="7" fill="#1b82e6"/>
+              <rect x="148" y="92" width="14" height="32" rx="7" fill="#1b82e6"/>
+              <!-- Jacket -->
+              <path d="M56,162 Q100,178 144,162 L152,188 Q100,196 48,188 Z" fill="#5bbcff"/>
+              <rect x="88" y="142" width="24" height="22" rx="10" fill="#fde0cd"/>
+              <!-- Head -->
+              <ellipse cx="100" cy="107" rx="47" ry="46" fill="#ffe3d0"/>
+              <!-- Trendy Parted Hair -->
+              <path d="M51,98 Q52,46 102,46 Q150,48 149,98 Q134,68 112,82 Q102,68 88,84 Q66,68 51,98 Z" fill="#2c242b"/>
+              <!-- Eyebrows -->
+              <path d="M70,92 Q80,88 89,92" fill="none" stroke="#2c242b" stroke-width="2.8" stroke-linecap="round"/>
+              <path d="M111,92 Q120,88 130,92" fill="none" stroke="#2c242b" stroke-width="2.8" stroke-linecap="round"/>
+              <!-- Blush -->
+              <ellipse cx="69" cy="119" rx="9" ry="4.5" fill="#ff9ec4" opacity="0.55"/>
+              <ellipse cx="131" cy="119" rx="9" ry="4.5" fill="#ff9ec4" opacity="0.55"/>
+              <!-- Normal Eyes -->
+              <g id="james-eyes-normal" class="eye-group">
+                <ellipse cx="80" cy="105" rx="7.2" ry="8.5" fill="#221b22"/>
+                <circle cx="77.8" cy="102" r="2.6" fill="#ffffff"/>
+                <ellipse cx="120" cy="105" rx="7.2" ry="8.5" fill="#221b22"/>
+                <circle cx="117.8" cy="102" r="2.6" fill="#ffffff"/>
+              </g>
+              <!-- Wink -->
+              <g id="james-eyes-wink" style="display:none;">
+                <ellipse cx="80" cy="105" rx="7.2" ry="8.5" fill="#221b22"/>
+                <circle cx="77.8" cy="102" r="2.6" fill="#ffffff"/>
+                <path d="M111,106 Q120,96 129,106" fill="none" stroke="#221b22" stroke-width="3.6" stroke-linecap="round"/>
+              </g>
+              <!-- Cool Sunglasses -->
+              <g id="james-eyes-cool" style="display:none;">
+                <rect x="63" y="96" width="32" height="19" rx="6" fill="#0e2e4a" stroke="#5bbcff" stroke-width="2.5"/>
+                <rect x="105" y="96" width="32" height="19" rx="6" fill="#0e2e4a" stroke="#5bbcff" stroke-width="2.5"/>
+                <line x1="95" y1="104" x2="105" y2="104" stroke="#5bbcff" stroke-width="3"/>
+              </g>
+              <!-- Happy -->
+              <g id="james-eyes-happy" style="display:none;">
+                <path d="M71,106 Q80,95 89,106" fill="none" stroke="#221b22" stroke-width="3.8" stroke-linecap="round"/>
+                <path d="M111,106 Q120,95 129,106" fill="none" stroke="#221b22" stroke-width="3.8" stroke-linecap="round"/>
+              </g>
+              <!-- Mouth -->
+              <path id="james-mouth" d="M89,124 Q100,134 113,122" fill="none" stroke="#c95b7a" stroke-width="3.2" stroke-linecap="round"/>
+            </svg>
+          </div>
+
+          <div class="bias-stats">
+            <span class="tap-pill">Dipencet: <strong id="count-james">0</strong>x</span>
+            <span class="mood-tag" id="mood-james">Mode: Cool Gemas 🎧</span>
+          </div>
+          <div class="bias-controls">
+            <button type="button" class="mini-icon-btn" onclick="pressBias('james')">✨ Pencet Animasi</button>
+            <button type="button" class="mini-icon-btn" onclick="triggerBiasPhoto('james')">🖼️ Pakai Foto</button>
+            <input type="file" id="bias-file-james" accept="image/*" hidden />
+          </div>
+        </article>
+
+        <!-- 3. RYUL LNGSHOT -->
+        <article class="bias-card" id="card-ryul">
+          <span class="bias-badge">LNGSHOT • Main Rapper 🎤</span>
+          <h3>Ryul</h3>
+          <div class="speech-bubble" id="quote-ryul">Let's go Elizabeth! Kasih beat biru muda~ 🔥</div>
+
+          <div class="face-stage" id="stage-ryul" onclick="pressBias('ryul', event)" role="button" tabindex="0" aria-label="Pencet animasi muka Ryul LNGSHOT">
+            <img id="custom-img-ryul" class="bias-custom-img" alt="Foto Ryul LNGSHOT" />
+            <svg viewBox="0 0 200 200" id="svg-ryul">
+              <!-- Hip-hop Street Collar -->
+              <path d="M56,162 Q100,180 144,162 L152,188 Q100,196 48,188 Z" fill="#1e4e79"/>
+              <path d="M82,162 L100,176 L118,162" fill="#8fd3ff"/>
+              <rect x="88" y="142" width="24" height="22" rx="10" fill="#fde0ce"/>
+              <!-- Ears with cute stud -->
+              <circle cx="52" cy="110" r="9.5" fill="#fde0ce"/>
+              <circle cx="50" cy="116" r="2.6" fill="#7ec8ff"/>
+              <circle cx="148" cy="110" r="9.5" fill="#fde0ce"/>
+              <circle cx="150" cy="116" r="2.6" fill="#7ec8ff"/>
+              <!-- Head -->
+              <ellipse cx="100" cy="107" rx="46" ry="45" fill="#ffe4d3"/>
+              <!-- Cute Pastel Blue Beanie + Textured Hair -->
+              <path d="M53,88 Q56,38 100,36 Q144,38 147,88 Z" fill="#5bbcff"/>
+              <rect x="49" y="76" width="102" height="18" rx="9" fill="#8fd3ff" stroke="#ffffff" stroke-width="2"/>
+              <path d="M54,94 Q70,84 84,96 Q100,82 116,96 Q130,84 146,94" fill="none" stroke="#25212b" stroke-width="8" stroke-linecap="round"/>
+              <!-- Blush -->
+              <ellipse cx="70" cy="119" rx="9" ry="4.5" fill="#ff94be" opacity="0.6"/>
+              <ellipse cx="130" cy="119" rx="9" ry="4.5" fill="#ff94be" opacity="0.6"/>
+              <!-- Normal Eyes -->
+              <g id="ryul-eyes-normal" class="eye-group">
+                <ellipse cx="80" cy="106" rx="7" ry="8" fill="#1b1922"/>
+                <circle cx="78" cy="103" r="2.5" fill="#ffffff"/>
+                <ellipse cx="120" cy="106" rx="7" ry="8" fill="#1b1922"/>
+                <circle cx="118" cy="103" r="2.5" fill="#ffffff"/>
+              </g>
+              <!-- Wink -->
+              <g id="ryul-eyes-wink" style="display:none;">
+                <path d="M71,106 Q80,97 89,106" fill="none" stroke="#1b1922" stroke-width="3.6" stroke-linecap="round"/>
+                <ellipse cx="120" cy="106" rx="7" ry="8" fill="#1b1922"/>
+                <circle cx="118" cy="103" r="2.5" fill="#ffffff"/>
+              </g>
+              <!-- Swag Shades -->
+              <g id="ryul-eyes-swag" style="display:none;">
+                <path d="M62,98 L95,98 L91,114 Q77,118 65,112 Z" fill="#16446b" stroke="#ffffff" stroke-width="2"/>
+                <path d="M105,98 L138,98 L135,112 Q123,118 109,114 Z" fill="#16446b" stroke="#ffffff" stroke-width="2"/>
+                <line x1="95" y1="102" x2="105" y2="102" stroke="#ffffff" stroke-width="2.5"/>
+              </g>
+              <!-- Happy -->
+              <g id="ryul-eyes-happy" style="display:none;">
+                <path d="M71,107 Q80,95 89,107" fill="none" stroke="#1b1922" stroke-width="3.8" stroke-linecap="round"/>
+                <path d="M111,107 Q120,95 129,107" fill="none" stroke="#1b1922" stroke-width="3.8" stroke-linecap="round"/>
+              </g>
+              <!-- Mouth -->
+              <path id="ryul-mouth" d="M89,124 Q100,133 111,124" fill="none" stroke="#c95b7a" stroke-width="3.2" stroke-linecap="round"/>
+              <!-- Little Mic Accent -->
+              <g id="ryul-mic" transform="translate(132, 134) rotate(-18)">
+                <rect x="4" y="10" width="6" height="18" rx="3" fill="#33a3ff"/>
+                <circle cx="7" cy="7" r="7" fill="#ffffff" stroke="#1b82e6" stroke-width="2.5"/>
+              </g>
+            </svg>
+          </div>
+
+          <div class="bias-stats">
+            <span class="tap-pill">Dipencet: <strong id="count-ryul">0</strong>x</span>
+            <span class="mood-tag" id="mood-ryul">Mode: Swag Gemas 🎤</span>
+          </div>
+          <div class="bias-controls">
+            <button type="button" class="mini-icon-btn" onclick="pressBias('ryul')">✨ Pencet Animasi</button>
+            <button type="button" class="mini-icon-btn" onclick="triggerBiasPhoto('ryul')">🖼️ Pakai Foto</button>
+            <input type="file" id="bias-file-ryul" accept="image/*" hidden />
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- About Elizabeth -->
+    <section id="tentang" class="section-card">
+      <div class="section-header">
+        <span class="sub">💎 Profil Singkat</span>
+        <h2>Tentang Artis Elizabeth</h2>
+        <p>Sedikit cerita gemas tentang Elizabeth dan dunia biru mudanya.</p>
+      </div>
+
+      <div class="facts-grid">
+        <div class="fact-box">
+          <span class="fact-emoji">🩵</span>
+          <h4>Warna Favorit: Biru Muda</h4>
+          <p>Menenangkan seperti langit cerah pagi hari, tapi tetap manis, ceria, dan penuh pesona gemas!</p>
+        </div>
+        <div class="fact-box">
+          <span class="fact-emoji">🌟</span>
+          <h4>Pesona Artis Cantik</h4>
+          <p>Selalu tampil anggun sekaligus menggemaskan di setiap momen — abadikan 3 foto terbaikmu di galeri atas!</p>
+        </div>
+        <div class="fact-box">
+          <span class="fact-emoji">🎶</span>
+          <h4>Bias Support System</h4>
+          <p>Ditemani animasi interaktif Jungkook BTS, James CORTIS, dan Ryul LNGSHOT yang siap menghibur kapan pun dipencet!</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox Modal for 3 Photos -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
+    <div class="lightbox-box">
+      <button type="button" class="lightbox-close" onclick="closeLightbox()" aria-label="Tutup">✕</button>
+      <img id="lightbox-img" alt="Preview Foto Elizabeth" />
+      <p class="lightbox-caption" id="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <footer>
+    Dibuat khusus dengan 💙 untuk <strong>Elizabeth</strong> — Artis Cantik nan Gemas ✨
+  </footer>
+
+  <script>
+    // ---------- Sound FX (Web Audio API - Cute Pop Chime) ----------
+    let soundEnabled = true;
+    let audioCtx = null;
+
+    const soundToggle = document.getElementById('soundToggle');
+    soundToggle.addEventListener('click', () => {
+      soundEnabled = !soundEnabled;
+      soundToggle.textContent = soundEnabled ? '🔊 Suara: ON' : '🔇 Suara: OFF';
+      if (soundEnabled) playPop(587.33);
+    });
+
+    function playPop(freq = 523.25) {
+      if (!soundEnabled) return;
+      try {
+        const AudioContext = window.AudioContext || window.webkitAudioContext;
+        if (!audioCtx) audioCtx = new AudioContext();
+        if (audioCtx.state === 'suspended') audioCtx.resume();
+
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = 'sine';
+        const now = audioCtx.currentTime;
+        osc.frequency.setValueAtTime(freq, now);
+        osc.frequency.exponentialRampToValueAtTime(freq * 1.45, now + 0.11);
+
+        gain.gain.setValueAtTime(0.14, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.16);
+
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        osc.start(now);
+        osc.stop(now + 0.17);
+      } catch (_) {
+        // Ignore audio errors on restricted environments
+      }
+    }
+
+    // ---------- Particle Burst Helper ----------
+    function spawnParticles(x, y, emojis = ['🩵', '✨', '🌸']) {
+      for (let i = 0; i < 8; i++) {
+        const el = document.createElement('span');
+        el.className = 'particle';
+        el.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+        const angle = (Math.PI * 2 * i) / 8 + (Math.random() * 0.5 - 0.25);
+        const dist = 55 + Math.random() * 65;
+        el.style.left = `${x - 10}px`;
+        el.style.top = `${y - 10}px`;
+        el.style.setProperty('--tx', `${Math.cos(angle) * dist}px`);
+        el.style.setProperty('--ty', `${Math.sin(angle) * dist - 25}px`);
+        el.style.setProperty('--rot', `${Math.round(Math.random() * 140 - 70)}deg`);
+        document.body.appendChild(el);
+        setTimeout(() => el.remove(), 1050);
+      }
+    }
+
+    // ---------- Elizabeth Hero Mascot & Love Counter ----------
+    let loveCount = Number(localStorage.getItem('elizabeth_love_count') || 99);
+    const loveCountEl = document.getElementById('loveCount');
+    loveCountEl.textContent = loveCount;
+
+    function sendElizabethLove(e) {
+      loveCount += 1;
+      loveCountEl.textContent = loveCount;
+      localStorage.setItem('elizabeth_love_count', String(loveCount));
+      playPop(659.25);
+      const rect = e.currentTarget.getBoundingClientRect();
+      const x = e.clientX || rect.left + rect.width / 2;
+      const y = e.clientY || rect.top + rect.height / 2;
+      spawnParticles(x, y, ['🩵', '💙', '✨', '🎀', '🌸']);
+    }
+
+    document.getElementById('loveBtn').addEventListener('click', sendElizabethLove);
+    document.getElementById('elizabethMascot').addEventListener('click', sendElizabethLove);
+
+    // ---------- 3 Photos Gallery (local file fallback + localStorage upload) ----------
+    const photoSlots = [1, 2, 3];
+
+    function showPhotoInSlot(slot, src) {
+      const img = document.getElementById(`img-${slot}`);
+      const ph = document.getElementById(`ph-${slot}`);
+      const frame = document.getElementById(`frame-${slot}`);
+      img.src = src;
+      img.style.display = 'block';
+      ph.style.display = 'none';
+      frame.classList.add('has-photo');
+    }
+
+    function initPhotos() {
+      photoSlots.forEach((slot) => {
+        const savedCap = localStorage.getItem(`elizabeth_cap_${slot}`);
+        const capInput = document.getElementById(`cap-${slot}`);
+        if (savedCap) capInput.value = savedCap;
+        capInput.addEventListener('input', () => {
+          localStorage.setItem(`elizabeth_cap_${slot}`, capInput.value);
+        });
+
+        const savedImg = localStorage.getItem(`elizabeth_photo_${slot}`);
+        if (savedImg) {
+          showPhotoInSlot(slot, savedImg);
+        } else {
+          // Try loading local foto1.jpg, foto2.jpg, foto3.jpg if user placed them in the folder
+          const probe = new Image();
+          probe.onload = () => showPhotoInSlot(slot, `foto${slot}.jpg`);
+          probe.src = `foto${slot}.jpg`;
+        }
+
+        // File input listener
+        const fileInput = document.getElementById(`file-${slot}`);
+        fileInput.addEventListener('change', (ev) => {
+          const file = ev.target.files && ev.target.files[0];
+          if (file) readPhotoToSlot(slot, file);
+        });
+
+        // Drag & drop support
+        const frame = document.getElementById(`frame-${slot}`);
+        frame.addEventListener('dragover', (ev) => {
+          ev.preventDefault();
+          frame.style.transform = 'scale(1.02)';
+        });
+        frame.addEventListener('dragleave', () => {
+          frame.style.transform = '';
+        });
+        frame.addEventListener('drop', (ev) => {
+          ev.preventDefault();
+          frame.style.transform = '';
+          const file = ev.dataTransfer.files && ev.dataTransfer.files[0];
+          if (file && file.type.startsWith('image/')) {
+            readPhotoToSlot(slot, file);
+          }
+        });
+      });
+    }
+
+    function readPhotoToSlot(slot, file) {
+      const reader = new FileReader();
+      reader.onload = () => {
+        const dataUrl = reader.result;
+        showPhotoInSlot(slot, dataUrl);
+        try {
+          localStorage.setItem(`elizabeth_photo_${slot}`, dataUrl);
+        } catch (_) {
+          // If image is huge for localStorage, it still shows for current session
+        }
+        playPop(698.46);
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function triggerUpload(slot) {
+      document.getElementById(`file-${slot}`).click();
+    }
+
+    function handleFrameClick(slot) {
+      const img = document.getElementById(`img-${slot}`);
+      if (img.style.display === 'block' && img.src) {
+        openLightbox(slot);
+      } else {
+        triggerUpload(slot);
+      }
+    }
+
+    function openLightbox(slot) {
+      const img = document.getElementById(`img-${slot}`);
+      if (img.style.display !== 'block' || !img.src) {
+        triggerUpload(slot);
+        return;
+      }
+      document.getElementById('lightbox-img').src = img.src;
+      document.getElementById('lightbox-caption').textContent = document.getElementById(`cap-${slot}`).value;
+      document.getElementById('lightbox').classList.add('open');
+      playPop(587.33);
+    }
+
+    function closeLightbox(event) {
+      if (!event || event.target.id === 'lightbox' || event.target.classList.contains('lightbox-close')) {
+        document.getElementById('lightbox').classList.remove('open');
+      }
+    }
+
+    // ---------- Interactive Bias Faces (Jungkook BTS, James CORTIS, Ryul LNGSHOT) ----------
+    const biasConfig = {
+      jk: {
+        count: 0,
+        modeIndex: 0,
+        freq: 523.25,
+        particles: ['🐰', '💜', '✨', '🩵', '🎶'],
+        animClasses: ['anim-boing', 'anim-dance', 'anim-spin'],
+        modes: [
+          {
+            label: 'Mode: Gemas 🐰',
+            quote: 'Annyeong Elizabeth! Pencet aku terus ya~ 💜',
+            eyes: 'jk-eyes-normal',
+            mouth: 'M88,125 Q100,136 112,125',
+            earScale: 'scale(1)'
+          },
+          {
+            label: 'Mode: Kedip Love 😉',
+            quote: 'Wink buat Elizabeth yang paling cantik! 😘💜',
+            eyes: 'jk-eyes-wink',
+            mouth: 'M89,124 Q100,138 111,124',
+            earScale: 'scale(1.08)'
+          },
+          {
+            label: 'Mode: Starry Eyes 🤩',
+            quote: 'Wahhh Elizabeth gemas banget hari ini!! ✨🐰',
+            eyes: 'jk-eyes-star',
+            mouth: 'M87,122 Q100,141 113,122',
+            earScale: 'scale(1.16) translateY(-4px)'
+          },
+          {
+            label: 'Mode: Bunny Happy 🥰',
+            quote: 'Saranghae Elizabeth! Semangat selalu~ 💙🐰',
+            eyes: 'jk-eyes-happy',
+            mouth: 'M86,123 Q100,140 114,123',
+            earScale: 'scale(1.12)'
+          }
+        ],
+        allEyes: ['jk-eyes-normal', 'jk-eyes-wink', 'jk-eyes-star', 'jk-eyes-happy']
+      },
+      james: {
+        count: 0,
+        modeIndex: 0,
+        freq: 587.33,
+        particles: ['🎧', '💙', '⭐', '🕺', '✨'],
+        animClasses: ['anim-dance', 'anim-boing', 'anim-spin'],
+        modes: [
+          {
+            label: 'Mode: Cool Gemas 🎧',
+            quote: 'Yo Elizabeth! Ayo dance bareng biru muda~ 💙',
+            eyes: 'james-eyes-normal',
+            mouth: 'M89,124 Q100,134 113,122'
+          },
+          {
+            label: 'Mode: Wink Idol 😉',
+            quote: 'Koreografi hari ini khusus buat Elizabeth! ✨',
+            eyes: 'james-eyes-wink',
+            mouth: 'M88,123 Q100,136 114,121'
+          },
+          {
+            label: 'Mode: Swag Shades 😎',
+            quote: 'CORTIS energy ON! Elizabeth paling bersinar! 🌟',
+            eyes: 'james-eyes-cool',
+            mouth: 'M90,125 Q102,135 114,121'
+          },
+          {
+            label: 'Mode: Happy Smile 🥰',
+            quote: 'Hehe, makasih udah pencet aku Elizabeth! 🩵',
+            eyes: 'james-eyes-happy',
+            mouth: 'M87,122 Q100,138 113,122'
+          }
+        ],
+        allEyes: ['james-eyes-normal', 'james-eyes-wink', 'james-eyes-cool', 'james-eyes-happy']
+      },
+      ryul: {
+        count: 0,
+        modeIndex: 0,
+        freq: 659.25,
+        particles: ['🎤', '🔥', '🩵', '💎', '✨'],
+        animClasses: ['anim-spin', 'anim-boing', 'anim-dance'],
+        modes: [
+          {
+            label: 'Mode: Swag Gemas 🎤',
+            quote: "Let's go Elizabeth! Kasih beat biru muda~ 🔥",
+            eyes: 'ryul-eyes-normal',
+            mouth: 'M89,124 Q100,133 111,124'
+          },
+          {
+            label: 'Mode: Rapper Wink 😉',
+            quote: 'LNGSHOT check! Elizabeth gemas no.1! 💎',
+            eyes: 'ryul-eyes-wink',
+            mouth: 'M88,123 Q101,135 113,122'
+          },
+          {
+            label: 'Mode: Cool Shades 😎',
+            quote: 'Busan swag buat Elizabeth tercinta! 🩵🎤',
+            eyes: 'ryul-eyes-swag',
+            mouth: 'M90,125 Q101,134 112,122'
+          },
+          {
+            label: 'Mode: Happy Blush 🥰',
+            quote: 'Aigoo~ ketawa bareng yuk Elizabeth! 🌸✨',
+            eyes: 'ryul-eyes-happy',
+            mouth: 'M87,122 Q100,138 113,122'
+          }
+        ],
+        allEyes: ['ryul-eyes-normal', 'ryul-eyes-wink', 'ryul-eyes-swag', 'ryul-eyes-happy']
+      }
+    };
+
+    function applyBiasMode(id) {
+      const cfg = biasConfig[id];
+      const mode = cfg.modes[cfg.modeIndex];
+
+      cfg.allEyes.forEach((eyeId) => {
+        const el = document.getElementById(eyeId);
+        if (el) el.style.display = eyeId === mode.eyes ? 'inline' : 'none';
+      });
+
+      const mouth = document.getElementById(`${id}-mouth`);
+      if (mouth) mouth.setAttribute('d', mode.mouth);
+
+      if (id === 'jk' && mode.earScale) {
+        document.getElementById('jk-ears').style.transform = mode.earScale;
+      }
+
+      document.getElementById(`mood-${id}`).textContent = mode.label;
+      document.getElementById(`quote-${id}`).textContent = mode.quote;
+    }
+
+    function pressBias(id, event) {
+      const cfg = biasConfig[id];
+      cfg.count += 1;
+      cfg.modeIndex = (cfg.modeIndex + 1) % cfg.modes.length;
+      document.getElementById(`count-${id}`).textContent = cfg.count;
+
+      applyBiasMode(id);
+      playPop(cfg.freq + (cfg.modeIndex * 45));
+
+      const stage = document.getElementById(`stage-${id}`);
+      stage.classList.remove('anim-boing', 'anim-dance', 'anim-spin');
+      void stage.offsetWidth; // restart CSS animation
+      const animClass = cfg.animClasses[cfg.count % cfg.animClasses.length];
+      stage.classList.add(animClass);
+
+      const rect = stage.getBoundingClientRect();
+      const px = event && event.clientX ? event.clientX : rect.left + rect.width / 2;
+      const py = event && event.clientY ? event.clientY : rect.top + rect.height / 2;
+      spawnParticles(px, py, cfg.particles);
+    }
+
+    // Keyboard accessibility for bias faces
+    ['jk', 'james', 'ryul'].forEach((id) => {
+      const stage = document.getElementById(`stage-${id}`);
+      stage.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          pressBias(id);
+        }
+      });
+
+      // Custom photo upload for bias face
+      const input = document.getElementById(`bias-file-${id}`);
+      input.addEventListener('change', (ev) => {
+        const file = ev.target.files && ev.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = () => {
+          document.getElementById(`custom-img-${id}`).src = reader.result;
+          stage.classList.add('using-photo');
+          pressBias(id);
+        };
+        reader.readAsDataURL(file);
+      });
+    });
+
+    function triggerBiasPhoto(id) {
+      const stage = document.getElementById(`stage-${id}`);
+      if (stage.classList.contains('using-photo')) {
+        // Toggle back to animated SVG face if already using custom photo
+        stage.classList.remove('using-photo');
+        playPop(440);
+      } else {
+        document.getElementById(`bias-file-${id}`).click();
+      }
+    }
+
+    document.getElementById('partyAllBtn').addEventListener('click', () => {
+      ['jk', 'james', 'ryul'].forEach((id, idx) => {
+        setTimeout(() => pressBias(id), idx * 140);
+      });
+    });
+
+    document.getElementById('resetBiasBtn').addEventListener('click', () => {
+      ['jk', 'james', 'ryul'].forEach((id) => {
+        biasConfig[id].modeIndex = 0;
+        applyBiasMode(id);
+      });
+      playPop(440);
+    });
+
+    initPhotos();
+  </script>
+</body>
+</html>
